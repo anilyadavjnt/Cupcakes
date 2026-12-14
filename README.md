@@ -50,13 +50,7 @@ Cuppy Cupcakes is a beautiful cupcake shopping application developed using **Swi
 
 Add your app screenshots here.
 
-```text
-Screenshots/
-├── SplashScreen.png
-├── HomeScreen.png
-├── CartScreen.png
-└── OrderForm.png
-```
+
 
 ## 👨‍💻 Developer
 
