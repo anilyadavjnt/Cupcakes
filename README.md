@@ -51,9 +51,9 @@ Cuppy Cupcakes is a beautiful cupcake shopping application developed using **Swi
 
 <img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-14 at 23 16 05" src="https://github.com/user-attachments/assets/6e5f53ef-c232-4dac-b803-e022eee07712" />
 
-<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-14 at 23 15 55" src="https://github.com/user-attachments/assets/8f16fb12-e8fa-41c0-885c-9eaea9831344" />
+<img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-14 at 23 15 55" src="https://github.com/user-attachments/assets/8f16fb12-e8fa-41c0-885c-9eaea9831344" />
 
-<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-14 at 23 16 21" src="https://github.com/user-attachments/assets/e3d0d171-b18d-4430-99a3-43aa792794f6" />
+<img width="300" height="550" alt="Simulator Screenshot - iPhone 14 Pro - 2026-12-14 at 23 16 21" src="https://github.com/user-attachments/assets/e3d0d171-b18d-4430-99a3-43aa792794f6" />
 
 
 ## 👨‍💻 Developer
