@@ -1,4 +1,3 @@
-
 # 🧁 Cuppy Cupcakes – iOS App
 
 Cuppy Cupcakes is a beautiful cupcake shopping application developed using **SwiftUI**. It provides a delightful shopping experience with an attractive pink-themed UI.
