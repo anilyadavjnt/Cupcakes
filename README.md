@@ -68,4 +68,3 @@ Cuppy Cupcakes is a beautiful cupcake shopping application developed using **Swi
 ⭐ If you like this project, don't forget to star the repository!
 
 #Swift #SwiftUI #iOSDevelopment #iOSApp
-
